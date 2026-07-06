@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Quiz Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Start Screen -->
+    <div id="start-screen">
+        <h1>🎯 Welcome to My Quiz</h1>
+
+        <input type="text" id="username" placeholder="Enter Your Name">
+
+        <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" style="display:none;">
+
+        <h2 id="question-number"></h2>
+
+        <h3 id="question"></h3>
+
+        <div id="options">
+
+            <label class="option">
+                <input type="radio" name="answer" value="0">
+                <span id="option0"></span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="answer" value="1">
+                <span id="option1"></span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="answer" value="2">
+                <span id="option2"></span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="answer" value="3">
+                <span id="option3"></span>
+            </label>
+
+        </div>
+
+        <button id="next-btn">Next</button>
+
+        <button id="submit-btn" style="display:none;">Submit Quiz</button>
+
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" style="display:none;">
+
+        <h1>🎉 Quiz Completed!</h1>
+
+        <h2 id="welcome-user"></h2>
+
+        <h3 id="score"></h3>
+
+        <h3 id="percentage"></h3>
+
+        <button onclick="location.reload()">Restart Quiz</button>
+
+    </div>
+
+</div>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
